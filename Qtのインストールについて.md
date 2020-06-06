@@ -1,0 +1,1 @@
+![インストーラ](C:\Users\motonobu_tominaga\Downloads\qt\画像\インストーラー.png)
