@@ -1,1 +1,1 @@
-![インストーラ](image\インストーラー.png)
+![インストーラ](image\installer.png "インストーラ")
