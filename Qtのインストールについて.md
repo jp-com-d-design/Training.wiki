@@ -1,1 +1,1 @@
-![インストーラ](image\installer.png "インストーラ")
+![インストーラ](https://github.com/jp-com-d-design/Training/wiki/image/installer.png)
